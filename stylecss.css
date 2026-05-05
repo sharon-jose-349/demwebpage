@@ -1,0 +1,156 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Global */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #f4f4f4;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: #007acc;
+  color: #fff;
+  padding: 1rem 0;
+}
+
+.l1{
+    display:flex ;
+    justify-content: center;
+    align-items:center;
+}
+.l2 img{
+    height:60px;
+
+}
+.na1 nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 0.5rem ;
+}
+.na1 nav ul li a{
+   text-decoration:none;
+  color: #fff;
+  font-weight: bold;
+}
+.ho{
+  background: url("banner.jpg") no-repeat center center/cover;
+  height: 60vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.h01 {
+  color: #fff;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+.btn{
+display: inline;
+padding: 0,7rem 1.5rem;
+background: #007acc;
+color: white;
+text-decoration: none;
+border-radius: 7px;
+}
+section {
+  padding: 2rem 1rem;
+}
+h2 {
+  margin-bottom: 1rem;
+  color: #00aacc;
+}
+.a1,.c1,.s1,.syp1,.n1{
+max-width: 1000px;
+margin: auto;  
+}
+.c2,.s2,.syp2 {
+display: flex;
+gap: 3rem;
+flex-wrap: wrap;
+}
+.c3,.s3,.syp3{
+background: #ba454511;
+padding: 1rem;
+border-radius: 40px;
+box-shadow: 0 10px 4px rgba(108, 137, 216, 0.777);
+flex: 1;
+min-width: 250px;
+text-align: center; 
+}
+.s3 img {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 0.5rem;
+}
+.btn-outline {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border: 2px solid #007acc;
+  color: #007acc;
+  text-decoration: none;
+  border-radius: 4px;
+  margin-top: 0.5rem;
+}
+.n1 {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+.n3 input {
+  flex: 1;
+  padding: 0.5rem;
+}
+
+.n3 button {
+  padding: 0.5rem 1rem;
+  background: #007acc;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+}
+
+/* Footer */
+.f {
+  background: #333;
+  color: #fff;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.f1 img {
+  height: 50px;
+  margin-bottom: 0.5rem;
+}
+
+.f2{
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.f2 a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.f3 a img {
+  height: 25px;
+  margin: 0 0.5rem;
+}
+
+.line-1 {
+  border-top: 1px solid #555;
+  margin: 1rem 0;
+}
